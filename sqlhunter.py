@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SQLHunter Pro - Advanced SQL Injection Scanner
-# Author: ATHEX BLACK HAT
+# Author: CEO INZIMAM
 # Version: 2.1 (bugfix + POST support)
 # For authorized penetration testing only
 
@@ -63,7 +63,7 @@ def banner():
    ╚════██║██║▄▄ ██║██║           ██╔══██║██║   ██║██║╚██╗██║   ██║   ██╔══╝  ██╔══██╗
    ███████║╚██████╔╝██║           ██║  ██║╚██████╔╝██║ ╚████║   ██║   ███████╗██║  ██║
    ╚══════╝ ╚═════╝ ███████║      ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
-                             DEVELOPER - ATHEX BLACK HAT
+                             DEVELOPER - CEO INZIMAM
 {W}"""
     print(art)
     print(f"{M}{'═'*75}{W}")
