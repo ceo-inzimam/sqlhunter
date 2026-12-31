@@ -7,12 +7,12 @@
 ### Advanced SQL Injection Scanner
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Version](https://img.shields.io/badge/Version-2.1-blue?style=for-the-badge)](https://github.com/Athexblackhat2/sqlhunter/releases)
+[![Version](https://img.shields.io/badge/Version-2.1-blue?style=for-the-badge)](https://github.com/ceo-inzimam/sqlhunter/releases)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge)]()
 [![Security](https://img.shields.io/badge/Focus-Web%20Security-red?style=for-the-badge)](https://owasp.org/www-community/attacks/SQL_Injection)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
-[![Stars](https://img.shields.io/github/stars/Athexblackhat2/sqlhunter?style=for-the-badge&color=yellow)](https://github.com/Athexblackhat2/sqlhunter/stargazers)
+[![Stars](https://img.shields.io/github/stars/ceo-inzimam/sqlhunter?style=for-the-badge&color=yellow)](https://github.com/ceo-inzimam/sqlhunter/stargazers)
 
 **A modern, multi-threaded SQL Injection scanner supporting GET & POST parameters,  
 5 database engines, and 4 detection techniques — built for authorized penetration testers.**
@@ -164,7 +164,7 @@ Injects a **unique visible marker** via `UNION SELECT` and checks if it appears 
 
 ```
 # 1. Clone the repository
-git clone https://github.com/Athexblackhat2/sqlhunter.git
+git clone https://github.com/ceo-inzimam/sqlhunter.git
 cd sqlhunter
 
 # 2. (Recommended) Create a virtual environment
@@ -189,7 +189,7 @@ pip install -r requirements.txt
    ╚════██║██║▄▄ ██║██║           ██╔══██║██║   ██║██║╚██╗██║   ██║   ██╔══╝  ██╔══██╗
    ███████║╚██████╔╝██║           ██║  ██║╚██████╔╝██║ ╚████║   ██║   ███████╗██║  ██║
    ╚══════╝ ╚═════╝ ███████║      ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
-                             DEVELOPER - ATHEX BLACK HAT
+                             DEVELOPER - CEO - INZIMAM
 
 usage: python3 sqlhunter.py [options]
 
@@ -337,9 +337,9 @@ By using SQLHunter Pro, you agree that:
 
 <div align="center">
 
-**ATHEX BLACK HAT**
+**CEO - INZIMAM**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Athexblackhat2-181717?style=for-the-badge&logo=github)](https://github.com/Athexblackhat2)
+[![GitHub](https://img.shields.io/badge/GitHub-ceo-inzimam-181717?style=for-the-badge&logo=github)](https://github.com/ceo-inzimam)
 
 *"Break it to fix it — ethically."*
 
@@ -350,6 +350,6 @@ By using SQLHunter Pro, you agree that:
 
 ### ⭐ If SQLHunter Pro helped you, star the repo!
 
-**Made with 🖤 by ATHEX BLACK HAT**
+**Made with 🖤 by CEO - INZIMAM**
 
 </div>
